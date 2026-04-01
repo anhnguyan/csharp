@@ -1,0 +1,28 @@
+﻿<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PhoAmThuc.ScanPage"
+    Title="Quét mã">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Label Text="Quét mã để vào phố ẩm thực"
+               FontSize="20"
+               HorizontalOptions="Center"/>
+
+        <Border HeightRequest="300"
+                BackgroundColor="LightGray"
+                StrokeShape="RoundRectangle 20">
+
+            <Label Text="Camera Scan ở đây"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"/>
+        </Border>
+
+        <Button Text="Quét ngay"
+                BackgroundColor="Black"
+                TextColor="White"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

@@ -1,0 +1,21 @@
+<Shell
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:PhoAmThuc"
+    x:Class="PhoAmThuc.AppShell">
+
+    <TabBar>
+        <Tab Title="Quét">
+            <ShellContent ContentTemplate="{DataTemplate local:ScanPage}" />
+        </Tab>
+
+        <Tab Title="Quán ăn">
+            <ShellContent ContentTemplate="{DataTemplate local:FoodListPage}" />
+        </Tab>
+
+        <Tab Title="Gần bạn">
+            <ShellContent ContentTemplate="{DataTemplate local:NearbyPage}" />
+        </Tab>
+    </TabBar>
+
+</Shell>

@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\foodlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\foodlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\scanpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\scanpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\nearbypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\nearbypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\scanpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\scanpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\foodlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\foodlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|c:\\users\\anh\\documents\\code\\c#\\phoamthuc\\phoamthuc\\foodlistpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D17B4E64-AFBA-4D31-A185-63ECABCE549D}|PhoAmThuc\\PhoAmThuc.csproj|solutionrelative:phoamthuc\\foodlistpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PhoAmThuc\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\App.xaml.cs",
+              "RelativeToolTip": "PhoAmThuc\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T00:42:23.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\AppShell.xaml",
+              "RelativeDocumentMoniker": "PhoAmThuc\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\AppShell.xaml",
+              "RelativeToolTip": "PhoAmThuc\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T00:24:03.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\FoodListPage.xaml",
+              "RelativeDocumentMoniker": "PhoAmThuc\\FoodListPage.xaml",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\FoodListPage.xaml",
+              "RelativeToolTip": "PhoAmThuc\\FoodListPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T00:24:02.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\App.xaml",
+              "RelativeDocumentMoniker": "PhoAmThuc\\App.xaml",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\App.xaml",
+              "RelativeToolTip": "PhoAmThuc\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T00:08:45.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "PhoAmThuc\\Models\\Food.cs",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\Models\\Food.cs",
+              "RelativeToolTip": "PhoAmThuc\\Models\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:54:54.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FoodListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\FoodListPage.xaml",
+              "RelativeDocumentMoniker": "PhoAmThuc\\FoodListPage.xaml",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\FoodListPage.xaml",
+              "RelativeToolTip": "PhoAmThuc\\FoodListPage.xaml",
+              "ViewState": "AgIAABYAAAAAAAAAAAArwCUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T15:44:11.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FoodListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\FoodListPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhoAmThuc\\FoodListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\FoodListPage.xaml.cs",
+              "RelativeToolTip": "PhoAmThuc\\FoodListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:20:59.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ScanPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\ScanPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhoAmThuc\\ScanPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\ScanPage.xaml.cs",
+              "RelativeToolTip": "PhoAmThuc\\ScanPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T16:05:35.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScanPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\ScanPage.xaml",
+              "RelativeDocumentMoniker": "PhoAmThuc\\ScanPage.xaml",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\ScanPage.xaml",
+              "RelativeToolTip": "PhoAmThuc\\ScanPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T16:05:35.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NearbyPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\NearbyPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhoAmThuc\\NearbyPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anh\\Documents\\CODE\\C#\\PhoAmThuc\\PhoAmThuc\\NearbyPage.xaml.cs",
+              "RelativeToolTip": "PhoAmThuc\\NearbyPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:45:17.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
