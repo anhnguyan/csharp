@@ -1,0 +1,26 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FoodApp.Views.FoodListPage"
+             Title="Danh sách quán ăn">
+
+    <StackLayout Padding="10">
+        <Button Text="Quét mã" Clicked="OnScanClicked" />
+
+        <CollectionView ItemsSource="{Binding FoodList}" SelectionMode="Single"
+                        SelectionChanged="OnItemSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="5" CornerRadius="10" HasShadow="True" Padding="10">
+                        <StackLayout Orientation="Horizontal" Spacing="10">
+                            <Image Source="{Binding Image}" WidthRequest="60" HeightRequest="60" Aspect="AspectFill"/>
+                            <StackLayout>
+                                <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="16"/>
+                                <Label Text="{Binding Description}" FontSize="12" TextColor="Gray"/>
+                            </StackLayout>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </StackLayout>
+</ContentPage>
